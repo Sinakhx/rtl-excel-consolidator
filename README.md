@@ -2,6 +2,8 @@
 
 A user-friendly desktop application for consolidating multiple Excel sheets into a single file with proper formatting and RTL (Right-to-Left) support for Persian/Arabic text.
 
+<img src="./assets/picture.png" alt="Excel Consolidator Screenshot" style="border-radius: 10px; box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);">
+
 ## 🌟 Features
 
 -   **Drag & Drop Interface**: Simply drag your Excel file into the application
